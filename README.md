@@ -45,17 +45,16 @@ All of the code is in one R notebook, **`DM_Final_project.ipynb`**, that runs fr
 ## The steps (sections of the notebook)
 
 | Part # | What it does |
-|---|---|---|
-| Part 1 | Loads DESeq2 and ggplot2, makes the output folders (`mkdir -p`) |
-| Part 2 | Reads the first dataset files |
-| Part 3 | Reads the second dataset files |
-| Part 4 | Save the cleaned up files from above | 
-| Part 5 | Load the cleaned tables into variables | 
-| Part 6 | DEseq setup |
-| Part 7 | Run DEseq on the each dataset | 
-| Part 8 | Merge the results together to compare | 
-| Part 9 | Make UP DEG venn diagram | 
-| Part 10 | Make DOWN DEG venn diagram | 
+1. | Part 1 | Loads DESeq2 and ggplot2 |
+2. | Part 2 | Reads the first dataset files |
+3. | Part 3 | Reads the second dataset files |
+4. | Part 4 | Save the cleaned up files from above | 
+5. | Part 5 | Load the cleaned tables into variables | 
+6. | Part 6 | DEseq setup |
+7. | Part 7 | Run DEseq on the each dataset | 
+8. | Part 8 | Merge the results together to compare | 
+9. | Part 9 | Make UP DEG venn diagram |
+10.  Part 10 | Make DOWN DEG venn diagram | 
 
 ## Repository organization
 
@@ -70,4 +69,4 @@ DM_Final_Project.ipynb   the whole analysis (R notebook), run top to bottom
 
 ## Use of AI
 
-This analysis was initially written by me, and then cleaned up/made prettier and added comments by Claude. The cleaned up plots were then saved as files on Cocalc under Plots -> Claude_version.
+This analysis was initially written by me, and then cleaned up/made prettier and added comments by Claude. More in-depth information about how this was implemented/validated can be found in the DM_final_project_implementation.md file in `~/P00_Final_Project` The cleaned up plots were then saved as files on Cocalc under `~/P00_Final_Project_Data/Plots/Claude_version`.
