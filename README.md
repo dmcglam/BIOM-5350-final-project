@@ -40,7 +40,7 @@ All of the code is in one R notebook, **`DM_Final_project.ipynb`**, that runs fr
 2. Open `DM_Final_Project.ipynb` from the repository folder (it uses the R kernel).
 3. Choose **Kernel → Restart and Run All**. 
 
-**Software:** R with the packages **DESeq2** and **ggplot2** (both used in class and installed on CoCalc).
+**Software Needed:** R with the packages **DESeq2** and **ggplot2** (both used in class and installed on CoCalc).
 
 ## The steps (sections of the notebook)
 
@@ -70,4 +70,4 @@ DM_Final_Project.ipynb   the whole analysis (R notebook), run top to bottom
 
 ## Use of AI
 
-This analysis was initially written by me, and then cleaned up/made prettier and added comments by Claude. All analysis choice were made by me before any code was written. 
+This analysis was initially written by me, and then cleaned up/made prettier and added comments by Claude. All analysis choices were made by me.
