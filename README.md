@@ -70,4 +70,4 @@ DM_Final_Project.ipynb   the whole analysis (R notebook), run top to bottom
 
 ## Use of AI
 
-This analysis was initially written by me, and then cleaned up/made prettier and added comments by Claude. All analysis choices were made by me.
+This analysis was initially written by me, and then cleaned up/made prettier and added comments by Claude. The cleaned up plots were then saved as files on Cocalc under Plots -> Claude_version.
